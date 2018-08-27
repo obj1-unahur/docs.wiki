@@ -30,6 +30,9 @@ git clone http://gitlab.sagradoalcal.edu.ar/apuntes-tecnica/ruby-objetos.git
 
 Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `ruby-objetos`.
 
+### Subir a Github un código en mi maquina
+
+...
 
 
 ### Registrando los cambios
