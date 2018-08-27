@@ -1,5 +1,3 @@
-# Guía rápida de Git
-
 ### Comenzando a trabajar con GIT
 
 Si es la primera vez que usas GIT tendrás que realizar un paso adicional: decirle a `git` quién sos.
