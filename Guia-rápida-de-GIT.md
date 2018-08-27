@@ -4,7 +4,7 @@
 
 Lo primero que debemos hacer es averiguar la URL del repositorio, esto en GitLab se logra entrando y copiando el link que aparece en la pantalla principal del repositorio:
 
-![](./assets/images/git-url.png)
+[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
 
 Una vez obtenido ese link (que se puede copiar haciendo clic en el maletín), abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
 
