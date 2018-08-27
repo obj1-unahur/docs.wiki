@@ -1,8 +1,26 @@
 # Guía rápida de Git
 
+### Comenzando a trabajar con GIT
+
+Si es la primera vez que usas GIT tendrás que realizar un paso adicional: decirle a `git` quién sos.
+
+Para hacer esto, corré el siguiente comando, reemplazando los argumentos por tu nombre y el mail con el que te registraste en Github:
+
+```bash
+cd multipepita # podés omitir esto si ya estás adentro de la carpeta de tu proyecto
+git config user.name "Juan Pérez"
+git config user.email "jperex@wollok.org"
+```
+
+### Comenzando a trabajar, con un repositorio nuevo
+
+
+....
+
+
 ### Comenzando a trabajar, con un repositorio existente
 
-Lo primero que debemos hacer es averiguar la URL del repositorio, esto en GitLab se logra entrando y copiando el link que aparece en la pantalla principal del repositorio:
+Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal del repositorio:
 
 [[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
 
@@ -14,15 +32,7 @@ git clone http://gitlab.sagradoalcal.edu.ar/apuntes-tecnica/ruby-objetos.git
 
 Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `ruby-objetos`.
 
-**IMPORTANTE:** si estás usando una computadora compartida (como las del laboratorio o las de las aulas), tendrás que realizar un paso adicional: decirle a `git` quién sos. Esto es importante, porque si no el trabajo que hagas quedará registrado a nombre de la última persona que haya configurado su cuenta.
 
-Para hacer esto, corré el siguiente comando, reemplazando los argumentos por tu nombre y el mail con el que te registraste en GitLab:
-
-```bash
-cd ruby-objetos # podés omitir esto si ya estás adentro de la carpeta de tu proyecto
-git config user.name "Emiliano Zapata"
-git config user.email "ezapata@planayala.org.mx"
-```
 
 ### Registrando los cambios
 
