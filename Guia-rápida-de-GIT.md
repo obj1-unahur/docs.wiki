@@ -46,7 +46,7 @@ Una vez obtenido ese link , abriremos una consola y utilizaremos el comando `git
 git clone https://github.com/wollok/multipepita.git
 ```
 
-Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `ruby-objetos`.
+Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
 
 ### Registrando los cambios
 
@@ -83,7 +83,7 @@ Delta compression using up to 4 threads.
 Compressing objects: 100% (3/3), done.
 Writing objects: 100% (3/3), 460 bytes | 0 bytes/s, done.
 Total 3 (delta 2), reused 0 (delta 0)
-To git@gitlab.sagradoalcal.edu.ar:apuntes-tecnica/ruby-objetos.git
+To git@github.com:wollok/multipepita.git
    c037f15..8d218e2  master -> master
 ```
 
