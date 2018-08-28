@@ -16,6 +16,23 @@ Lo primero que debemos hacer es crear un nuevo repositorio en la nube, esto en G
 
 [[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/new-repo.png|alt=octocat]]
 
+Luego nos resta asociar un repositorio local con el repositorio recién creado en Github y nos vamos a encontrar con 2 escenarios posibles.
+El primer escenario es cuando es un proyecto nuevo y no tenemos nada previo como para subir, si es el caso, lo que tenemos que hacer es crear una carpeta en nuestro disco local ejecutando el siguiente comando en la terminal:
+
+```bash
+mkdir nuevo_proyecto
+cd nuevo_proyecto
+```
+una vez creada esa carpeta donde vamos a contener nuestro código, ejecutamos los siguientes comando que van a crear un repositorio Git local y asociar el mismo el creado en Github.
+
+```bash
+echo "# nuevo_proyecto" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin git@github.com:usuario_git/nuevo_proyecto.git
+git push -u origin master
+```
 
 ### Comenzando a trabajar, con un repositorio existente
 
@@ -23,18 +40,13 @@ Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github
 
 [[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
 
-Una vez obtenido ese link (que se puede copiar haciendo clic en el maletín), abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
+Una vez obtenido ese link , abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
 
 ```bash
-git clone http://gitlab.sagradoalcal.edu.ar/apuntes-tecnica/ruby-objetos.git
+git clone https://github.com/wollok/multipepita.git
 ```
 
 Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `ruby-objetos`.
-
-### Subir a Github un código en mi maquina
-
-...
-
 
 ### Registrando los cambios
 
