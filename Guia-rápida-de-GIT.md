@@ -14,7 +14,7 @@ git config user.email "jperex@wollok.org"
 
 Lo primero que debemos hacer es crear un nuevo repositorio en la nube, esto en Github se logra dandole click al siguiente boton:
 
-[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/new-repository.png|alt=octocat]]
+[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/new-repo.png|alt=octocat]]
 
 
 ### Comenzando a trabajar, con un repositorio existente
