@@ -1,6 +1,6 @@
-### Comenzando a trabajar con GIT
+# Guía rápida de Git
 
-Si es la primera vez que usas GIT tendrás que realizar un paso adicional: decirle a `git` quién sos.
+Si es la primera vez que usas Git tendrás que realizar un paso adicional: decirle a `git` quién sos.
 
 Para hacer esto, corré el siguiente comando, reemplazando los argumentos por tu nombre y el mail con el que te registraste en Github:
 
@@ -9,6 +9,20 @@ cd multipepita # podés omitir esto si ya estás adentro de la carpeta de tu pro
 git config user.name "Juan Pérez"
 git config user.email "jperex@wollok.org"
 ```
+
+### Comenzando a trabajar, con un repositorio existente
+
+Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal del repositorio:
+
+[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
+
+Una vez obtenido ese link , abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
+
+```bash
+git clone https://github.com/wollok/multipepita.git
+```
+
+Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
 
 ### Comenzando a trabajar, con un repositorio nuevo
 
@@ -30,23 +44,9 @@ echo "# nuevo_proyecto" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
-git remote add origin git@github.com:usuario_git/nuevo_proyecto.git
+git remote add origin https://github.com/miusuario/nuevo_proyecto.git
 git push -u origin master
 ```
-
-### Comenzando a trabajar, con un repositorio existente
-
-Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal del repositorio:
-
-[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
-
-Una vez obtenido ese link , abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
-
-```bash
-git clone https://github.com/wollok/multipepita.git
-```
-
-Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
 
 ### Registrando los cambios
 
