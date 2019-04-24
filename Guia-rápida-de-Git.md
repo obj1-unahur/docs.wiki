@@ -24,30 +24,6 @@ git clone https://github.com/wollok/multipepita.git
 
 Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
 
-### Comenzando a trabajar, con un repositorio nuevo
-
-Lo primero que debemos hacer es crear un nuevo repositorio en la nube, esto en Github se logra dandole click al siguiente boton:
-
-[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/new-repo.png|alt=octocat]]
-
-Luego nos resta asociar un repositorio local con el repositorio recién creado en Github y nos vamos a encontrar con 2 escenarios posibles.
-El primer escenario es cuando es un proyecto nuevo y no tenemos nada previo como para subir, si es el caso, lo que tenemos que hacer es crear una carpeta en nuestro disco local ejecutando el siguiente comando en la terminal:
-
-```bash
-mkdir nuevo_proyecto
-cd nuevo_proyecto
-```
-una vez creada esa carpeta donde vamos a contener nuestro código, ejecutamos los siguientes comando que van a crear un repositorio Git local y asociar el mismo el creado en Github.
-
-```bash
-echo "# nuevo_proyecto" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin https://github.com/miusuario/nuevo_proyecto.git
-git push -u origin master
-```
-
 ### Registrando los cambios
 
 Cada vez que "termines algo", es buena idea registrar esos cambios, haciendo lo que en git se denomina _commit_. Un _commit_ es básicamente una serie de cambios acompañado por un mensaje que explica qué fue lo que se hizo. Algunos ejemplos:
