@@ -1,22 +1,35 @@
 # Guía rápida de Git
 
-Si es la primera vez que usas Git tendrás que realizar un paso adicional: decirle a `git` quién sos.
-
-Para hacer esto, corré el siguiente comando, reemplazando los argumentos por tu nombre y el mail con el que te registraste en Github:
+## Referencia rápida
 
 ```bash
-cd multipepita # podés omitir esto si ya estás adentro de la carpeta de tu proyecto
+# Descargar el repositorio
+git clone https://github.com/wollok/multipepita.git
+
+# Entrar a la carpeta
+cd multipepita 
+
+# Configurar el usuario
 git config user.name "Juan Pérez"
 git config user.email "jperex@wollok.org"
+
+# Registrar los cambios
+git add .
+git commit -m "Agregados métodos volar y comer a Pepita"
+
+# Subir los cambios al servidor
+git push origin master
 ```
 
-### Comenzando a trabajar, con un repositorio existente
+## Explicación paso a paso
 
-Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal del repositorio:
+### 1) Comenzando a trabajar, con un repositorio existente
+
+Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal:
 
 [[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
 
-Una vez obtenido ese link , abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
+Una vez obtenido ese link, abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
 
 ```bash
 git clone https://github.com/wollok/multipepita.git
@@ -24,9 +37,11 @@ git clone https://github.com/wollok/multipepita.git
 
 Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
 
-### Registrando los cambios
+### 2) Registrando los cambios
 
-Cada vez que "termines algo", es buena idea registrar esos cambios, haciendo lo que en git se denomina _commit_. Un _commit_ es básicamente una serie de cambios acompañado por un mensaje que explica qué fue lo que se hizo. Algunos ejemplos:
+Cada vez que "termines algo" (un método, una funcionalidad, un test, etc), es buena idea registrar esos cambios, haciendo lo que en `git` se denomina _commit_. Un _commit_ es básicamente una serie de cambios acompañado por un mensaje que explica qué fue lo que se hizo, podríamos pensarlo como una pequeña versión de nuestro programa. 
+
+Algunos ejemplos de mensajes de commit:
 
 * Terminada vista de estudiantes.
 * Creado modelo de artistas.
@@ -39,13 +54,13 @@ git add .
 git commit -m "Acá, haciendo mi primer commit"
 ```
 
-Con eso, los cambios quedarán registrados y el repositorio listo para seguir trabajando.
+Con eso, los cambios quedarán registrados (aún dentro de nuestra compu) y el repositorio listo para seguir trabajando.
 
 ### Subiendo los cambios al servidor
 
-De vez en cuando (típicamente antes de irte o de dejar de trabajar) tenés que subir tus cambios al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposición para que tus compañerxs de trabajo puedan verlo.
+De vez en cuando (típicamente antes de irte o de dejar de trabajar) tenés que subir tus commits al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposición para que las personas que trabajan con vos puedan verlo.
 
-Esto se consigue con un comando muy sencillo:
+Esto se consigue con un comando es muy sencillo, que sube todos los commits nuevos al servidor:
 
 ```bash
 git push origin master
