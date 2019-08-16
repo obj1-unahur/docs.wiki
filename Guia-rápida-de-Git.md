@@ -10,7 +10,7 @@ git clone https://github.com/wollok/multipepita.git
 cd multipepita 
 
 # Configurar el usuario
-git config user.name "Juan Pérez"
+git config user.name "Juana Pérez"
 git config user.email "jperex@wollok.org"
 
 # Registrar los cambios
@@ -25,9 +25,9 @@ git push origin master
 
 ### 1. Comenzando a trabajar, con un repositorio existente
 
-Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal:
+Lo primero que debemos hacer es averiguar la URL, esto en GitHub se logra entrando a la página del repositorio y copiando el link que aparece arriba a la derecha:
 
-[[https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png|alt=octocat]]
+<img src="https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png" width="500">
 
 Una vez obtenido ese link, abriremos una consola y utilizaremos el comando `git clone` para bajar el repositorio a nuestra compu. Por ejemplo, para bajar este repositorio haríamos lo siguiente:
 
@@ -35,7 +35,11 @@ Una vez obtenido ese link, abriremos una consola y utilizaremos el comando `git 
 git clone https://github.com/wollok/multipepita.git
 ```
 
-Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
+Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`. Todos los pasos que siguen asumen que estás dentro de la carpeta nueva, eso en este caso se logra ejecutando:
+
+```bash
+cd multipepita
+```
 
 ### 2. Registrando los cambios
 
