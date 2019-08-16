@@ -3,27 +3,25 @@
 ## Referencia rápida
 
 ```bash
-# Descargar el repositorio
+# 1. Descargar el repositorio
 git clone https://github.com/wollok/multipepita.git
-
-# Entrar a la carpeta
 cd multipepita 
 
-# Configurar el usuario
+# 2. Configurar el usuario
 git config user.name "Juana Pérez"
 git config user.email "jperex@wollok.org"
 
-# Registrar los cambios
+# 3. Registrar los cambios
 git add .
 git commit -m "Agregados métodos volar y comer a Pepita"
 
-# Subir los cambios al servidor
+# 4. Subir los cambios al servidor
 git push origin master
 ```
 
 ## Explicación paso a paso
 
-### 1. Comenzando a trabajar, con un repositorio existente
+### 1. Descargar el repositorio
 
 Lo primero que debemos hacer es averiguar la URL, esto en GitHub se logra entrando a la página del repositorio y copiando el link que aparece arriba a la derecha:
 
@@ -41,7 +39,28 @@ Finalizado este comando, tendremos el repositorio completo en una carpeta con su
 cd multipepita
 ```
 
-### 2. Registrando los cambios
+### 2. Configurar el usuario
+
+Git es un sistema de control de versiones, y está pensado para que varias personas contribuyan al mismo repositorio. Por esto, cada cambio que se registra está asociado a un usuario y antes de comenzar a trabajar debemos "decirle a Git quiénes somos". 
+
+Esto se puede hacer por cada repositorio (recomendado para computadoras compartidas) o para todo el sistema (más cómodo si trabajamos con compu propia). En esta guía elegimos hacerlo de la primera forma porque es como vamos a trabajar en el aula:
+
+```bash
+git config user.name "Juana Pérez"
+git config user.email "jperex@wollok.org"
+```
+
+Es importante que el mail coincida con el que tenés registrado en GitHub, porque eso será lo que la plataforma utilizará para relacionar tus commits con tu usuario.
+
+Si quisieras configurarlo de manera global, basta con agregar el flag `--global` a los comandos anteriores:
+
+```bash
+git config --global user.name "Juana Pérez"
+git config --global user.email "jperex@wollok.org"
+```
+
+
+### 3. Registrar los cambios
 
 Cada vez que "termines algo" (un método, una funcionalidad, un test, etc), es buena idea registrar esos cambios, haciendo lo que en `git` se denomina _commit_. Un _commit_ es básicamente una serie de cambios acompañado por un mensaje que explica qué fue lo que se hizo, podríamos pensarlo como una pequeña versión de nuestro programa. 
 
@@ -60,7 +79,7 @@ git commit -m "Acá, haciendo mi primer commit"
 
 Con eso, los cambios quedarán registrados (aún dentro de nuestra compu) y el repositorio listo para seguir trabajando.
 
-### 3. Subiendo los cambios al servidor
+### 4. Subir los cambios al servidor
 
 De vez en cuando (típicamente antes de irte o de dejar de trabajar) tenés que subir tus commits al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposición para que las personas que trabajan con vos puedan verlo.
 
