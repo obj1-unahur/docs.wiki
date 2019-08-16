@@ -23,7 +23,7 @@ git push origin master
 
 ## Explicación paso a paso
 
-### 1) Comenzando a trabajar, con un repositorio existente
+### 1. Comenzando a trabajar, con un repositorio existente
 
 Lo primero que debemos hacer es averiguar la URL del repositorio, esto en Github se logra entrando y copiando el link que aparece en la pantalla principal:
 
@@ -37,7 +37,7 @@ git clone https://github.com/wollok/multipepita.git
 
 Finalizado este comando, tendremos el repositorio completo en una carpeta con su nombre, en este caso `multipepita`.
 
-### 2) Registrando los cambios
+### 2. Registrando los cambios
 
 Cada vez que "termines algo" (un método, una funcionalidad, un test, etc), es buena idea registrar esos cambios, haciendo lo que en `git` se denomina _commit_. Un _commit_ es básicamente una serie de cambios acompañado por un mensaje que explica qué fue lo que se hizo, podríamos pensarlo como una pequeña versión de nuestro programa. 
 
@@ -56,7 +56,7 @@ git commit -m "Acá, haciendo mi primer commit"
 
 Con eso, los cambios quedarán registrados (aún dentro de nuestra compu) y el repositorio listo para seguir trabajando.
 
-### Subiendo los cambios al servidor
+### 3. Subiendo los cambios al servidor
 
 De vez en cuando (típicamente antes de irte o de dejar de trabajar) tenés que subir tus commits al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposición para que las personas que trabajan con vos puedan verlo.
 
