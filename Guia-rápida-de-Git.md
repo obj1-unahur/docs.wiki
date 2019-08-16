@@ -1,5 +1,3 @@
-# Guía rápida de Git
-
 ## Referencia rápida
 
 ```bash
