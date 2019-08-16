@@ -74,7 +74,7 @@ Para hacer un commit, hay que indicarle a git qué cambios vamos a incluir y lue
 
 ```bash
 git add .
-git commit -m "Acá, haciendo mi primer commit"
+git commit -m "Agregados métodos volar y comer a Pepita"
 ```
 
 Con eso, los cambios quedarán registrados (aún dentro de nuestra compu) y el repositorio listo para seguir trabajando.
