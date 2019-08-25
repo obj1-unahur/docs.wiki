@@ -17,11 +17,23 @@ git commit -m "Agregados métodos volar y comer a Pepita"
 git push origin master
 ```
 
-## Explicación paso a paso
+## Explicación detallada
 
-### 1. Descargar el repositorio
+###  De la nube a Wollok - paso a paso
 
-Lo primero que debemos hacer es averiguar la URL, esto en GitHub se logra entrando a la página del repositorio y copiando el link que aparece arriba a la derecha:
+#### 1. Ingresar a GitHub
+
+Lo primero que debemos hacer es ingresar a [GitHub](https://github.com) con el usuario y contraseña que tengamos registrado.
+
+#### 2. Encontrar el repositorio a descargar
+
+A continuación abrimos la página de nuestra [materia](https://obj1-unahur.github.io) y nos dirigimos a la solapa ___Cursada___ en donde encontraremos los ejercicios semanales que nos permitirán acceder a la URL que vamos a descargar.
+
+Presionado en el link ___Clonar el Ejercicio___ que corresponda, nos dirige a la página del repositorio que queremos descargar.
+
+#### 3. Descargar el repositorio
+
+Dentro del repositorio debemos copiar el link que aparece arriba a la derecha:
 
 <img src="https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/clone-url.png" width="500">
 
@@ -37,7 +49,7 @@ Finalizado este comando, tendremos el repositorio completo en una carpeta con su
 cd multipepita
 ```
 
-### 2. Configurar el usuario
+#### 4. Configurar el usuario
 
 Git es un sistema de control de versiones, y está pensado para que varias personas contribuyan al mismo repositorio. Por esto, cada cambio que se registra está asociado a un usuario y antes de comenzar a trabajar debemos "decirle a Git quiénes somos". 
 
@@ -56,9 +68,17 @@ Si quisieras configurarlo de manera global, basta con agregar el flag `--global`
 git config --global user.name "Juana Pérez"
 git config --global user.email "jperex@wollok.org"
 ```
+#### 5. Importar el proyecto a Wollok
+
+Para comenzar a trabajar en nuestro código debemos importar el proyecto descargado. Para logar esto, primero abrimos ___Wollok___, vamos al menú ___Archivo___ y luego al sub-menu ___Open Project from File System___. Y en el cuadro de dialogo que se abre debemos selecionar la carpeta que hemos descargado. En nuestro ejemplo, la carpeta es `multipepita`.
+
+<img src="https://github.com/obj1-unahur-2018s2/docs/blob/master/assets/wollok_import.png" width="800">
+
+Ya tenemos nuestro proyecto listo para comenzar a trabajar en nuestro código.
 
 
-### 3. Registrar los cambios
+###  De Wollok a la nube - paso a paso
+#### 1. Registrar los cambios
 
 Cada vez que "termines algo" (un método, una funcionalidad, un test, etc), es buena idea registrar esos cambios, haciendo lo que en `git` se denomina _commit_. Un _commit_ es básicamente una serie de cambios acompañado por un mensaje que explica qué fue lo que se hizo, podríamos pensarlo como una pequeña versión de nuestro programa. 
 
@@ -77,7 +97,7 @@ git commit -m "Agregados métodos volar y comer a Pepita"
 
 Con eso, los cambios quedarán registrados (aún dentro de nuestra compu) y el repositorio listo para seguir trabajando.
 
-### 4. Subir los cambios al servidor
+### 2. Subir los cambios al servidor
 
 De vez en cuando (típicamente antes de irte o de dejar de trabajar) tenés que subir tus commits al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposición para que las personas que trabajan con vos puedan verlo.
 
