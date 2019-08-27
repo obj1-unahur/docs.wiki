@@ -640,20 +640,32 @@ function setDocumentScrollTop(ypos)
 </head>
 <body class="markdown-body">
 <h2> <a id="referencia-r&aacute;pida" class="anchor" href="#referencia-r%C3%A1pida" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Referencia r&aacute;pida</h2> 
+<h3> <a id="de-la-nube-a-wollok" class="anchor" href="#de-la-nube-a-wollok" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>De la nube a Wollok</h3> 
 <div class="highlight highlight-source-shell">
- <pre><span class="pl-c"><span class="pl-c">#</span> 1. Descargar el repositorio</span>
+ <pre><span class="pl-c"><span class="pl-c">#</span> 1. Ingresar a GitHub</span>
+Ir a la p&aacute;gina de GitHub (https://github.com)
+
+<span class="pl-c"><span class="pl-c">#</span> 2. Encontrar el repositorio a descargar</span>
+Ir a la p&aacute;gina de Programaci&oacute;n con Objetos 1, secci&oacute;n Cursada (https://obj1-unahur.github.io/Cursada)
+
+<span class="pl-c"><span class="pl-c">#</span> 3. Descargar el repositorio</span>
 git clone https://github.com/wollok/multipepita.git
 <span class="pl-c1">cd</span> multipepita 
 
-<span class="pl-c"><span class="pl-c">#</span> 2. Configurar el usuario</span>
+<span class="pl-c"><span class="pl-c">#</span> 4. Configurar el usuario</span>
 git config user.name <span class="pl-s"><span class="pl-pds">&quot;</span>Juana P&eacute;rez<span class="pl-pds">&quot;</span></span>
 git config user.email <span class="pl-s"><span class="pl-pds">&quot;</span>jperex@wollok.org<span class="pl-pds">&quot;</span></span>
 
-<span class="pl-c"><span class="pl-c">#</span> 3. Registrar los cambios</span>
+<span class="pl-c"><span class="pl-c">#</span> 5. Importar el proyecto a Wollok</span>
+Archivo -<span class="pl-k">&gt;</span> Open Project from File System</pre>
+</div> 
+<h3> <a id="de-wollok-a-la-nube" class="anchor" href="#de-wollok-a-la-nube" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>De Wollok a la nube</h3> 
+<div class="highlight highlight-source-shell">
+ <pre><span class="pl-c"><span class="pl-c">#</span> 1. Registrar los cambios</span>
 git add <span class="pl-c1">.</span>
 git commit -m <span class="pl-s"><span class="pl-pds">&quot;</span>Agregados m&eacute;todos volar y comer a Pepita<span class="pl-pds">&quot;</span></span>
 
-<span class="pl-c"><span class="pl-c">#</span> 4. Subir los cambios al servidor</span>
+<span class="pl-c"><span class="pl-c">#</span> 2. Subir los cambios al servidor</span>
 git push origin master</pre>
 </div> 
 <h2> <a id="explicaci&oacute;n-detallada" class="anchor" href="#explicaci%C3%B3n-detallada" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Explicaci&oacute;n detallada</h2> 
@@ -706,7 +718,7 @@ git config --global user.email <span class="pl-s"><span class="pl-pds">&quot;</s
 git commit -m <span class="pl-s"><span class="pl-pds">&quot;</span>Agregados m&eacute;todos volar y comer a Pepita<span class="pl-pds">&quot;</span></span></pre>
 </div> 
 <p>Con eso, los cambios quedar&aacute;n registrados (a&uacute;n dentro de nuestra compu) y el repositorio listo para seguir trabajando.</p> 
-<h3> <a id="2-subir-los-cambios-al-servidor" class="anchor" href="#2-subir-los-cambios-al-servidor" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>2. Subir los cambios al servidor</h3> 
+<h4> <a id="2-subir-los-cambios-al-servidor" class="anchor" href="#2-subir-los-cambios-al-servidor" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>2. Subir los cambios al servidor</h4> 
 <p>De vez en cuando (t&iacute;picamente antes de irte o de dejar de trabajar) ten&eacute;s que subir tus commits al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposici&oacute;n para que las personas que trabajan con vos puedan verlo.</p> 
 <p>Esto se consigue con un comando es muy sencillo, que sube todos los commits nuevos al servidor:</p> 
 <div class="highlight highlight-source-shell">

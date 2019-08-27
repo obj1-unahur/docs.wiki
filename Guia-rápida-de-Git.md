@@ -1,19 +1,31 @@
 ## Referencia rápida
 
+### De la nube a Wollok
 ```bash
-# 1. Descargar el repositorio
+# 1. Ingresar a GitHub
+Ir a la página de GitHub (https://github.com)
+
+# 2. Encontrar el repositorio a descargar
+Ir a la página de Programación con Objetos 1, sección Cursada (https://obj1-unahur.github.io/Cursada)
+
+# 3. Descargar el repositorio
 git clone https://github.com/wollok/multipepita.git
 cd multipepita 
 
-# 2. Configurar el usuario
+# 4. Configurar el usuario
 git config user.name "Juana Pérez"
 git config user.email "jperex@wollok.org"
 
-# 3. Registrar los cambios
+# 5. Importar el proyecto a Wollok
+Archivo -> Open Project from File System
+```
+### De Wollok a la nube
+```bash
+# 1. Registrar los cambios
 git add .
 git commit -m "Agregados métodos volar y comer a Pepita"
 
-# 4. Subir los cambios al servidor
+# 2. Subir los cambios al servidor
 git push origin master
 ```
 
@@ -97,7 +109,7 @@ git commit -m "Agregados métodos volar y comer a Pepita"
 
 Con eso, los cambios quedarán registrados (aún dentro de nuestra compu) y el repositorio listo para seguir trabajando.
 
-### 2. Subir los cambios al servidor
+#### 2. Subir los cambios al servidor
 
 De vez en cuando (típicamente antes de irte o de dejar de trabajar) tenés que subir tus commits al servidor. Esto tiene dos objetivos: por un lado, tener un respaldo de tu trabajo y por otro ponerlo a disposición para que las personas que trabajan con vos puedan verlo.
 
