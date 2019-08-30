@@ -2,21 +2,25 @@
 
 ### De la nube a Wollok
 ```bash
-# 1. Ingresar a GitHub
-Ir a la página de GitHub (https://github.com)
+# 1. Ubicarse en la carpeta en la que se va a trabajar
+Una vez ubicado en esa carpeta, abrir una ventana de terminal (o consola).
+Todos los comandos de git se hacen desde la consola.
 
-# 2. Encontrar el repositorio a descargar
+# 2. Ingresar a GitHub
+Ir a la página de GitHub (https://github.com) y hacer "Sign in".
+
+# 3. Encontrar el repositorio a descargar
 Ir a la página de Programación con Objetos 1, sección Cursada (https://obj1-unahur.github.io/Cursada)
 
-# 3. Descargar el repositorio
+# 4. Descargar el repositorio
 git clone https://github.com/wollok/multipepita.git
 cd multipepita 
 
-# 4. Configurar el usuario
+# 5. Configurar el usuario
 git config user.name "Juana Pérez"
 git config user.email "jperex@wollok.org"
 
-# 5. Importar el proyecto a Wollok
+# 6. Importar el proyecto a Wollok
 Archivo -> Open Project from File System
 ```
 ### De Wollok a la nube
