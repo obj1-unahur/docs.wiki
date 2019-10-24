@@ -1,6 +1,7 @@
 ## Referencia rápida
 
-### De la nube a Wollok
+### De la nube a Wollok (para un repositorio nuevo)
+
 ```bash
 # 1. Ubicarse en la carpeta en la que se va a trabajar
 Una vez ubicado en esa carpeta, abrir una ventana de terminal (o consola).
@@ -23,7 +24,9 @@ git config user.email "jperex@wollok.org"
 # 6. Importar el proyecto a Wollok
 Archivo -> Open Project from File System
 ```
+
 ### De Wollok a la nube
+
 ```bash
 # 1. Registrar los cambios
 git add .
@@ -32,6 +35,25 @@ git commit -m "Agregados métodos volar y comer a Pepita"
 # 2. Subir los cambios al servidor
 git push origin master
 ```
+
+### De la nube a Wollok (para un repositorio existente)
+
+```bash
+# 1. Ubicarse en la carpeta en la carpeta del proyecto.
+Una vez ubicado en esa carpeta, abrir una ventana de terminal (o consola).
+Todos los comandos de git se hacen desde la consola.
+
+# 2. Descargar los cambios de GitHub.
+git pull origin master
+
+# 3. Si hay conflictos, resolverlos y después commitear. En este caso no se usa la opción `-m` para el commit, porque Git ya escribe el mensaje.
+git add .
+git commit
+
+# 4. Subir los cambios.
+git push origin master
+```
+
 
 ## Explicación detallada
 
