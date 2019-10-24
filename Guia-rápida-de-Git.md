@@ -11,7 +11,8 @@ Todos los comandos de git se hacen desde la consola.
 Ir a la página de GitHub (https://github.com) y hacer "Sign in".
 
 # 3. Encontrar el repositorio a descargar
-Ir a la página de Programación con Objetos 1, sección Cursada (https://obj1-unahur.github.io/Cursada)
+Ir a la página de Programación con Objetos 1, 
+sección Cursada (https://obj1-unahur.github.io/Cursada)
 
 # 4. Descargar el repositorio
 git clone https://github.com/wollok/multipepita.git
@@ -46,7 +47,9 @@ Todos los comandos de git se hacen desde la consola.
 # 2. Descargar los cambios de GitHub.
 git pull origin master
 
-# 3. Si hay conflictos, resolverlos y después commitear. En este caso no se usa la opción `-m` para el commit, porque Git ya escribe el mensaje.
+# 3. Si hay conflictos, resolverlos y después commitear. 
+# En este caso no se usa la opción `-m` para el commit, 
+# porque Git ya escribe el mensaje.
 git add .
 git commit
 
